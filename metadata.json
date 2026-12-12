@@ -1,0 +1,5 @@
+{
+  "name": "Musical Project",
+  "description": "A cozy computer-vision musical instrument and vocal companion studio for singers, featuring hand-tracked melodies, colorful screen effects, live pitch tuner, guided warm-ups, drone pitch pipe, and take recorder.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
